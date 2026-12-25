@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Banking reconciliation pipeline
+outputs/
+
+# Spark-generated artifacts
+spark-warehouse/
+metastore_db/
+derby.log
